@@ -3,8 +3,8 @@
 ### Backend Developer | DevOps Student
 
 ```java
-Name    :: Kelvyn
-Age     :: 16
+Name    :: Kelvyn Amaral
+Age     :: 17
 Country :: Brazil
 
 Focus   :: Backend Development
